@@ -12,9 +12,8 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, time as dtime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import quote
 
 import requests
 
@@ -27,6 +26,19 @@ DATA_FILE = ROOT / "docs" / "data" / "notices.json"
 
 BID_URL = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService/getBidPblancListInfoServcPPSSrch"
 PRESPEC_URL = "https://apis.data.go.kr/1230000/ao/HrcspSsstndrdInfoService/getPublicPrcureThngInfoServc"
+
+# 2026년 11월 10일 무렵부터 나라장터가 한 번에 조회할 수 있는 기간을 줄였습니다.
+# 시작일과 종료일의 "날짜 차이"가 6을 넘으면 07(입력범위값 초과)로 거절합니다.
+MAX_SPAN_DAYS = 6
+
+
+class ApiError(RuntimeError):
+    """나라장터가 HTTP 200 안에 담아 보내는 오류."""
+
+    def __init__(self, code, msg):
+        self.code = str(code)
+        self.msg = msg
+        super().__init__(f"[{self.code}] {msg}")
 
 
 # --------------------------------------------------------------------------
@@ -61,6 +73,47 @@ def fetch_with_retry(url, service_key, q, tries=5):
     raise RuntimeError(f"{tries}번 시도했지만 실패했습니다: {last}")
 
 
+def read_body(resp):
+    """정상 응답이면 body를 돌려주고, 오류 응답이면 ApiError 를 던집니다.
+
+    나라장터는 오류도 HTTP 200으로 보내면서 봉투 모양을 세 가지로 씁니다.
+      {"response": {"header": {"resultCode": "07", ...}}}
+      {"nkoneps.com.response.ResponseError": {"header": {...}}}
+      {"OpenAPI_ServiceResponse": {"cmmMsgHeader": {...}}}
+    """
+    try:
+        data = resp.json()
+    except Exception:
+        raise RuntimeError(f"응답을 해석할 수 없습니다: {resp.text[:300]}")
+
+    if not isinstance(data, dict):
+        raise RuntimeError(f"응답을 해석할 수 없습니다: {resp.text[:300]}")
+
+    # 정상 모양
+    if "response" in data and isinstance(data["response"], dict):
+        node = data["response"]
+        header = node.get("header") or {}
+        code = str(header.get("resultCode", "00"))
+        if code not in ("00", "0", ""):
+            raise ApiError(code, header.get("resultMsg", ""))
+        return node.get("body") or {}
+
+    # 인증키 오류 등
+    svc = data.get("OpenAPI_ServiceResponse")
+    if isinstance(svc, dict):
+        h = svc.get("cmmMsgHeader") or {}
+        raise ApiError(h.get("returnReasonCode", "?"),
+                       h.get("returnAuthMsg") or h.get("errMsg", ""))
+
+    # 범위 초과 등 오류 봉투
+    for v in data.values():
+        if isinstance(v, dict) and isinstance(v.get("header"), dict):
+            h = v["header"]
+            raise ApiError(h.get("resultCode", "?"), h.get("resultMsg", ""))
+
+    raise RuntimeError(f"응답을 해석할 수 없습니다: {resp.text[:300]}")
+
+
 def call_api(url, service_key, params, max_pages=20):
     """페이지를 끝까지 돌면서 items 리스트를 모아 반환합니다."""
     items = []
@@ -68,13 +121,7 @@ def call_api(url, service_key, params, max_pages=20):
         q = dict(params)
         q.update({"pageNo": page, "numOfRows": 100, "type": "json"})
 
-        resp = fetch_with_retry(url, service_key, q)
-
-        try:
-            body = resp.json()["response"]["body"]
-        except Exception:
-            # 인증키 오류 등은 XML로 돌아옵니다.
-            raise RuntimeError(f"응답을 해석할 수 없습니다: {resp.text[:400]}")
+        body = read_body(fetch_with_retry(url, service_key, q))
 
         chunk = body.get("items") or []
         if isinstance(chunk, dict):
@@ -92,6 +139,55 @@ def call_api(url, service_key, params, max_pages=20):
         time.sleep(0.5)
 
     return items
+
+
+# --------------------------------------------------------------------------
+# 조회 기간 쪼개기
+# --------------------------------------------------------------------------
+def date_windows(begin, end, max_days=MAX_SPAN_DAYS):
+    """[begin, end] 를 날짜 차이가 max_days 이하인 조각으로 나눕니다."""
+    windows = []
+    cur = begin
+    while cur <= end:
+        last_day = (cur + timedelta(days=max_days)).date()
+        stop = datetime.combine(last_day, dtime(23, 59), KST)
+        if stop > end:
+            stop = end
+        windows.append((cur, stop))
+        cur = stop + timedelta(minutes=1)
+    return windows
+
+
+def fetch_window(url, key, begin, end, depth=0):
+    """한 구간을 조회합니다. 범위 초과(07)면 반으로 쪼개 다시 시도합니다."""
+    span = {
+        "inqryDiv": "1",
+        "inqryBgnDt": begin.strftime("%Y%m%d%H%M"),
+        "inqryEndDt": end.strftime("%Y%m%d%H%M"),
+    }
+    try:
+        return call_api(url, key, span)
+    except ApiError as e:
+        if e.code == "07" and depth < 5 and (end - begin) > timedelta(hours=2):
+            mid = begin + (end - begin) / 2
+            print(f"  범위가 넓어 둘로 나눕니다 ({begin:%m/%d %H:%M} ~ {end:%m/%d %H:%M})")
+            left = fetch_window(url, key, begin, mid, depth + 1)
+            time.sleep(0.5)
+            right = fetch_window(url, key, mid + timedelta(minutes=1), end, depth + 1)
+            return left + right
+        raise
+
+
+def fetch_range(url, key, begin, end, label):
+    """기간 전체를 안전한 크기로 나눠 조회합니다."""
+    out = []
+    windows = date_windows(begin, end)
+    for i, (b, e) in enumerate(windows, 1):
+        print(f"[{label}] {b:%Y-%m-%d %H:%M} ~ {e:%Y-%m-%d %H:%M}  ({i}/{len(windows)})")
+        out += fetch_window(url, key, b, e)
+        if i < len(windows):
+            time.sleep(0.5)
+    return out
 
 
 # --------------------------------------------------------------------------
@@ -209,32 +305,25 @@ def collect():
 
     now = datetime.now(KST)
     begin = now - timedelta(days=config.LOOKBACK_DAYS)
-    span = {
-        "inqryDiv": "1",
-        "inqryBgnDt": begin.strftime("%Y%m%d%H%M"),
-        "inqryEndDt": now.strftime("%Y%m%d%H%M"),
-    }
 
     found = []
 
-    print(f"[입찰공고] {span['inqryBgnDt']} ~ {span['inqryEndDt']} 조회 중…")
-    raw = call_api(BID_URL, key, span)
-    print(f"  전체 {len(raw)}건 수신")
+    raw = fetch_range(BID_URL, key, begin, now, "입찰공고")
+    print(f"  입찰공고 {len(raw)}건 수신")
     found += [normalize_bid(x) for x in raw]
 
     if config.COLLECT_PRESPEC:
         try:
-            print("[사전규격] 조회 중…")
-            raw = call_api(PRESPEC_URL, prespec_key, span)
-            print(f"  전체 {len(raw)}건 수신")
+            raw = fetch_range(PRESPEC_URL, prespec_key, begin, now, "사전규격")
+            print(f"  사전규격 {len(raw)}건 수신")
             found += [normalize_prespec(x) for x in raw]
         except Exception as e:
             print(f"  사전규격 조회를 건너뜁니다: {e}")
 
-    # 영상 관련만 남기기
-    matched = []
+    # 영상 관련만 남기기 (구간이 겹칠 수 있어 공고번호로 중복 제거)
+    matched = {}
     for rec in found:
-        if not rec["title"]:
+        if not rec["title"] or rec["id"] in matched:
             continue
         score, hits = score_title(rec["title"])
         if score < config.MIN_SCORE:
@@ -242,10 +331,10 @@ def collect():
         rec["score"] = score
         rec["hits"] = hits[:5]
         rec["starred"] = any(o in rec["org"] for o in config.WATCH_ORGS)
-        matched.append(rec)
+        matched[rec["id"]] = rec
 
     print(f"→ 영상 관련 {len(matched)}건")
-    return matched
+    return list(matched.values())
 
 
 def merge(matched):
