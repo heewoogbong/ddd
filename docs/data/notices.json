@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T18:05:40.726100+09:00",
- "total": 542,
+ "updated_at": "2027-01-01T13:20:55.823864+09:00",
+ "total": 569,
  "notices": [
   {
    "id": "bid-R26BK01573703-001",
@@ -134,28 +134,6 @@
    "first_seen": "2026-10-07T11:31:53.582447+09:00"
   },
   {
-   "id": "pre-R26BD00280883",
-   "kind": "prespec",
-   "no": "R26BD00280883",
-   "title": "2026년 OTT특화 콘텐츠 제작지원(IP확보형) 내가 죽기로 결심한 것은 드라마 세트 제작",
-   "org": "미디어그룹테이크투 주식회사",
-   "demand_org": "미디어그룹테이크투 주식회사",
-   "posted_at": "2026-10-02T15:49:26+09:00",
-   "close_at": "2026-10-07T23:59:00+09:00",
-   "budget": 1353869000,
-   "method": "사전규격 의견등록",
-   "contact": "이정인",
-   "tel": "",
-   "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00280883&fileType=BFDTL&fileSeq=5",
-   "score": 2,
-   "hits": [
-    "콘텐츠",
-    "제작"
-   ],
-   "starred": false,
-   "first_seen": "2026-10-02T20:30:03.524352+09:00"
-  },
-  {
    "id": "bid-R26BK01759642-000",
    "kind": "bid",
    "no": "R26BK01759642-000",
@@ -266,28 +244,6 @@
    ],
    "starred": false,
    "first_seen": "2026-10-08T11:48:37.218652+09:00"
-  },
-  {
-   "id": "pre-R26BD00280705",
-   "kind": "prespec",
-   "no": "R26BD00280705",
-   "title": "K-FAST 채널 송출용 AI 더빙 콘텐츠 음성 편집 및 믹싱 용역",
-   "org": "(주)허드슨에이아이",
-   "demand_org": "(주)허드슨에이아이",
-   "posted_at": "2026-10-02T13:17:16+09:00",
-   "close_at": "2026-10-08T23:59:00+09:00",
-   "budget": 74800000,
-   "method": "사전규격 의견등록",
-   "contact": "신현진",
-   "tel": "",
-   "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00280705&fileType=BFDTL&fileSeq=1",
-   "score": 2,
-   "hits": [
-    "콘텐츠",
-    "편집"
-   ],
-   "starred": false,
-   "first_seen": "2026-10-02T20:30:03.524352+09:00"
   },
   {
    "id": "pre-R26BD00281132",
@@ -992,27 +948,6 @@
    ],
    "starred": false,
    "first_seen": "2026-10-08T21:23:29.439764+09:00"
-  },
-  {
-   "id": "bid-R26BK01752974-001",
-   "kind": "bid",
-   "no": "R26BK01752974-001",
-   "title": "국립민속박물관 세계민속관 전시 홍보물 제작",
-   "org": "문화체육관광부 국립민속박물관",
-   "demand_org": "문화체육관광부 국립민속박물관",
-   "posted_at": "2026-10-02T13:20:17+09:00",
-   "close_at": "2026-10-14T10:00:00+09:00",
-   "budget": 50000000,
-   "method": "제한경쟁",
-   "contact": "정은경",
-   "tel": "02-3704-3031",
-   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01752974&bidPbancOrd=001",
-   "score": 3,
-   "hits": [
-    "홍보물제작"
-   ],
-   "starred": false,
-   "first_seen": "2026-10-02T20:30:03.524352+09:00"
   },
   {
    "id": "bid-R26BK01768559-000",
@@ -9266,6 +9201,28 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "bid-R26BK01904247-000",
+   "kind": "bid",
+   "no": "R26BK01904247-000",
+   "title": "애니메이션·문화콘텐츠 특화분야 프로젝트Lab 성과공유회 행사 위탁용역",
+   "org": "국립순천대학교",
+   "demand_org": "국립순천대학교",
+   "posted_at": "2026-12-15T09:26:19+09:00",
+   "close_at": "2026-12-16T11:00:00+09:00",
+   "budget": 22000000,
+   "method": "수의계약",
+   "contact": "김재홍",
+   "tel": "061-750-3403",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904247&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "콘텐츠",
+    "애니메이션"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
    "id": "bid-R26BK01812241-000",
    "kind": "bid",
    "no": "R26BK01812241-000",
@@ -9461,6 +9418,28 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01903426-000",
+   "kind": "bid",
+   "no": "R26BK01903426-000",
+   "title": "순천시 영상미디어센터 리모델링 공사 건설폐기물 처리 용역",
+   "org": "전남광주통합특별시 순천시",
+   "demand_org": "전남광주통합특별시 순천시",
+   "posted_at": "2026-12-14T17:54:30+09:00",
+   "close_at": "2026-12-18T12:00:00+09:00",
+   "budget": 26859000,
+   "method": "수의계약",
+   "contact": "허지은",
+   "tel": "061-749-5680",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903426&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "영상",
+    "미디어"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "bid-R26BK01912521-000",
@@ -9685,6 +9664,48 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "bid-R26BK01897848-000",
+   "kind": "bid",
+   "no": "R26BK01897848-000",
+   "title": "2027년 경상북도농업방송 촬영편집장비 유지보수 용역",
+   "org": "경상북도 농업기술원",
+   "demand_org": "경상북도 농업기술원",
+   "posted_at": "2026-12-15T07:12:34+09:00",
+   "close_at": "2026-12-21T11:00:00+09:00",
+   "budget": 41997000,
+   "method": "수의계약",
+   "contact": "허태운",
+   "tel": "053-320-0273",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01897848&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "촬영편집"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01916586-000",
+   "kind": "bid",
+   "no": "R26BK01916586-000",
+   "title": "2027년 전자주주총회 영상촬영 및 송출 용역",
+   "org": "한국지역난방공사",
+   "demand_org": "한국지역난방공사",
+   "posted_at": "2026-12-21T11:12:35+09:00",
+   "close_at": "2026-12-21T18:00:00+09:00",
+   "budget": 14520000,
+   "method": "수의계약",
+   "contact": "고태경",
+   "tel": "031-780-4152",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916586&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "영상촬영"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
    "id": "pre-R26BD00316799",
    "kind": "prespec",
    "no": "R26BD00316799",
@@ -9771,6 +9792,28 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01896007-001",
+   "kind": "bid",
+   "no": "R26BK01896007-001",
+   "title": "2027년 보령시 SNS  동영상 콘텐츠 제작",
+   "org": "조달청 대전지방조달청",
+   "demand_org": "충청남도 보령시",
+   "posted_at": "2026-12-22T09:51:52+09:00",
+   "close_at": "2026-12-22T10:00:00+09:00",
+   "budget": 202013000,
+   "method": "제한경쟁",
+   "contact": "정재민",
+   "tel": "070-4056-8385",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896007&bidPbancOrd=001",
+   "score": 4,
+   "hits": [
+    "영상콘텐츠",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "bid-R26BK01899554-000",
@@ -10431,6 +10474,177 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "bid-R26BK01901084-000",
+   "kind": "bid",
+   "no": "R26BK01901084-000",
+   "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (PET데이터보안)",
+   "org": "강원대학교 산학협력단",
+   "demand_org": "강원대학교 산학협력단",
+   "posted_at": "2026-12-14T17:46:39+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 50000000,
+   "method": "제한경쟁",
+   "contact": "조성실",
+   "tel": "033-250-8939",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901084&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "교육콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01901550-000",
+   "kind": "bid",
+   "no": "R26BK01901550-000",
+   "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (N2SF보안설계)",
+   "org": "강원대학교 산학협력단",
+   "demand_org": "강원대학교 산학협력단",
+   "posted_at": "2026-12-14T17:47:47+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 50000000,
+   "method": "제한경쟁",
+   "contact": "조성실",
+   "tel": "033-250-8939",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901550&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "교육콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01901905-000",
+   "kind": "bid",
+   "no": "R26BK01901905-000",
+   "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (AIDC인프라관리)",
+   "org": "강원대학교 산학협력단",
+   "demand_org": "강원대학교 산학협력단",
+   "posted_at": "2026-12-14T17:48:19+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 50000000,
+   "method": "제한경쟁",
+   "contact": "조성실",
+   "tel": "033-250-8939",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01901905&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "교육콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01902064-000",
+   "kind": "bid",
+   "no": "R26BK01902064-000",
+   "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (AI보안)",
+   "org": "강원대학교 산학협력단",
+   "demand_org": "강원대학교 산학협력단",
+   "posted_at": "2026-12-14T17:48:45+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 50000000,
+   "method": "제한경쟁",
+   "contact": "조성실",
+   "tel": "033-250-8939",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01902064&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "교육콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01902125-000",
+   "kind": "bid",
+   "no": "R26BK01902125-000",
+   "title": "데이터보안활용 대표교과목 교육 콘텐츠 개발 (프라이버시솔루션)",
+   "org": "강원대학교 산학협력단",
+   "demand_org": "강원대학교 산학협력단",
+   "posted_at": "2026-12-14T17:49:41+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 50000000,
+   "method": "제한경쟁",
+   "contact": "조성실",
+   "tel": "033-250-8939",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01902125&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "교육콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01903507-000",
+   "kind": "bid",
+   "no": "R26BK01903507-000",
+   "title": "2026년 OTT특화 콘텐츠 제작지원(IP확보형) VFX/AI 용역",
+   "org": "(주)아이엠티브이",
+   "demand_org": "(주)아이엠티브이",
+   "posted_at": "2026-12-14T18:11:23+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 110000000,
+   "method": "제한경쟁",
+   "contact": "우보람",
+   "tel": "02-780-0350",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903507&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "콘텐츠",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01916276-000",
+   "kind": "bid",
+   "no": "R26BK01916276-000",
+   "title": "캠프마켓 D구역 토양오염 정화과정 영상기록 제작 용역",
+   "org": "인천광역시",
+   "demand_org": "인천광역시",
+   "posted_at": "2026-12-21T16:37:03+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 50000000,
+   "method": "수의계약",
+   "contact": "신은아",
+   "tel": "032-440-2453",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916276&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "제작",
+    "영상"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01917826-000",
+   "kind": "bid",
+   "no": "R26BK01917826-000",
+   "title": "2027 구미영상미디어센터 및 드림큐브 청소용역",
+   "org": "재단법인 구미문화재단",
+   "demand_org": "재단법인 구미문화재단",
+   "posted_at": "2026-12-21T17:25:35+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 49824000,
+   "method": "수의계약",
+   "contact": "김지윤",
+   "tel": "054-441-7414",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917826&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "영상",
+    "미디어"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
    "id": "bid-R26BK01900835-000",
    "kind": "bid",
    "no": "R26BK01900835-000",
@@ -10538,6 +10752,48 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01916972-000",
+   "kind": "bid",
+   "no": "R26BK01916972-000",
+   "title": "2027년 전남광주통합특별시의회 회의 생방송 및 영상제작 지원 용역",
+   "org": "전남광주통합특별시 의회사무처 광주청사",
+   "demand_org": "전남광주통합특별시 의회사무처 광주청사",
+   "posted_at": "2026-12-21T14:18:38+09:00",
+   "close_at": "2026-12-28T15:00:00+09:00",
+   "budget": 31280000,
+   "method": "수의계약",
+   "contact": "박은미",
+   "tel": "062-613-5043",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916972&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "영상제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01916972-001",
+   "kind": "bid",
+   "no": "R26BK01916972-001",
+   "title": "2027년 전남광주통합특별시의회 회의 생방송 및 영상제작 지원 용역",
+   "org": "전남광주통합특별시 의회사무처 광주청사",
+   "demand_org": "전남광주통합특별시 의회사무처 광주청사",
+   "posted_at": "2026-12-21T14:47:55+09:00",
+   "close_at": "2026-12-28T15:00:00+09:00",
+   "budget": 31280000,
+   "method": "수의계약",
+   "contact": "박은미",
+   "tel": "062-613-5043",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916972&bidPbancOrd=001",
+   "score": 3,
+   "hits": [
+    "영상제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "bid-R26BK01902690-000",
@@ -10779,6 +11035,28 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01916658-000",
+   "kind": "bid",
+   "no": "R26BK01916658-000",
+   "title": "(동의대학교 산학협력단) 2026년도 우수 기술 마케팅 영상 4종 제작",
+   "org": "동의대학교 산학협력단",
+   "demand_org": "동의대학교 산학협력단",
+   "posted_at": "2026-12-21T11:47:47+09:00",
+   "close_at": "2026-12-29T10:00:00+09:00",
+   "budget": 33000000,
+   "method": "제한경쟁",
+   "contact": "서지웅",
+   "tel": "051-890-2402",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916658&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "제작",
+    "영상"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "bid-R26BK01900813-000",
@@ -11024,6 +11302,50 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "bid-R26BK01916757-000",
+   "kind": "bid",
+   "no": "R26BK01916757-000",
+   "title": "PLAN·IT DISSOLVER 제품 홍보영상 제작 용역",
+   "org": "주식회사 플랜잇",
+   "demand_org": "주식회사 플랜잇",
+   "posted_at": "2026-12-21T14:20:16+09:00",
+   "close_at": "2026-12-30T10:00:00+09:00",
+   "budget": 41965000,
+   "method": "수의계약",
+   "contact": "고동현",
+   "tel": "***********",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916757&bidPbancOrd=000",
+   "score": 6,
+   "hits": [
+    "영상제작",
+    "홍보영상"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01928528-000",
+   "kind": "bid",
+   "no": "R26BK01928528-000",
+   "title": "(AID) 2027학년도 1학기 온라인 콘텐츠 개발 및 제작 용역",
+   "org": "강원특별자치도 강원도립대학교 산학협력단",
+   "demand_org": "강원특별자치도 강원도립대학교 산학협력단",
+   "posted_at": "2026-12-29T15:32:45+09:00",
+   "close_at": "2026-12-30T10:00:00+09:00",
+   "budget": 40000000,
+   "method": "수의계약",
+   "contact": "김은정",
+   "tel": "033-660-8101",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928528&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "콘텐츠",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
    "id": "bid-R26BK01913965-000",
    "kind": "bid",
    "no": "R26BK01913965-000",
@@ -11267,6 +11589,28 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "pre-R26BD00321796",
+   "kind": "prespec",
+   "no": "R26BD00321796",
+   "title": "2027년도 부산교육 홍보영상 제작 용역",
+   "org": "부산광역시교육청",
+   "demand_org": "부산광역시교육청",
+   "posted_at": "2026-12-31T17:52:19+09:00",
+   "close_at": "2027-01-03T23:59:00+09:00",
+   "budget": 78480000,
+   "method": "사전규격 의견등록",
+   "contact": "이정행",
+   "tel": "051-860-0743",
+   "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321796&fileType=BFDTL&fileSeq=1",
+   "score": 6,
+   "hits": [
+    "영상제작",
+    "홍보영상"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
    "id": "bid-R26BK01931641-000",
    "kind": "bid",
    "no": "R26BK01931641-000",
@@ -11287,6 +11631,28 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01916609-000",
+   "kind": "bid",
+   "no": "R26BK01916609-000",
+   "title": "2026년 부산형 지역성장 인재양성체계(앵커) 헬스케어 AX 융합형 미래인재 양성 AX 교육 콘텐츠 개발·제작 용역",
+   "org": "부산보건대학교 산학협력단",
+   "demand_org": "부산보건대학교 산학협력단",
+   "posted_at": "2026-12-21T11:44:28+09:00",
+   "close_at": "2027-01-04T15:00:00+09:00",
+   "budget": 50000000,
+   "method": "제한경쟁",
+   "contact": "김나영",
+   "tel": "**********",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916609&bidPbancOrd=000",
+   "score": 4,
+   "hits": [
+    "교육콘텐츠",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "pre-R26BD00321068",
@@ -11311,6 +11677,50 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "bid-R26BK01916179-000",
+   "kind": "bid",
+   "no": "R26BK01916179-000",
+   "title": "2027년 한국에너지정보문화재단 유튜브·인스타그램 제작 및 운영 용역",
+   "org": "조달청 서울지방조달청",
+   "demand_org": "한국에너지정보문화재단",
+   "posted_at": "2026-12-21T11:22:55+09:00",
+   "close_at": "2027-01-05T10:00:00+09:00",
+   "budget": 272362000,
+   "method": "제한경쟁",
+   "contact": "오윤범",
+   "tel": "02-590-8810",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916179&bidPbancOrd=000",
+   "score": 4,
+   "hits": [
+    "유튜브",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01919067-000",
+   "kind": "bid",
+   "no": "R26BK01919067-000",
+   "title": "2027년 보령시 SNS  동영상 콘텐츠 제작",
+   "org": "조달청 대전지방조달청",
+   "demand_org": "충청남도 보령시",
+   "posted_at": "2026-12-22T11:15:16+09:00",
+   "close_at": "2027-01-05T10:00:00+09:00",
+   "budget": 202013000,
+   "method": "제한경쟁",
+   "contact": "정재민",
+   "tel": "070-4056-8385",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919067&bidPbancOrd=000",
+   "score": 4,
+   "hits": [
+    "영상콘텐츠",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
    "id": "bid-R26BK01924565-000",
    "kind": "bid",
    "no": "R26BK01924565-000",
@@ -11333,6 +11743,27 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "bid-R26BK01916885-000",
+   "kind": "bid",
+   "no": "R26BK01916885-000",
+   "title": "[부트캠프] AI·AX 교육 콘텐츠 개발(초급 공통과정)용역 업체 선정",
+   "org": "조선이공대학교 산학협력단",
+   "demand_org": "조선이공대학교 산학협력단",
+   "posted_at": "2026-12-22T09:53:46+09:00",
+   "close_at": "2027-01-05T14:00:00+09:00",
+   "budget": 73000000,
+   "method": "제한경쟁",
+   "contact": "최상진",
+   "tel": "062-230-8083",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916885&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "교육콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
    "id": "bid-R26BK01922554-000",
    "kind": "bid",
    "no": "R26BK01922554-000",
@@ -11352,6 +11783,27 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01916906-000",
+   "kind": "bid",
+   "no": "R26BK01916906-000",
+   "title": "[부트캠프] AI·AX 교육 콘텐츠 개발(중급과정)용역 업체 선정",
+   "org": "조선이공대학교 산학협력단",
+   "demand_org": "조선이공대학교 산학협력단",
+   "posted_at": "2026-12-22T09:55:21+09:00",
+   "close_at": "2027-01-05T16:00:00+09:00",
+   "budget": 52000000,
+   "method": "제한경쟁",
+   "contact": "최상진",
+   "tel": "062-230-8083",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916906&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "교육콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "pre-R26BD00321741",
@@ -11417,6 +11869,73 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01918226-000",
+   "kind": "bid",
+   "no": "R26BK01918226-000",
+   "title": "수성대학교 개교 60주년 졸업생 숏폼 다큐멘터리 제작 업체선정 공고",
+   "org": "수성대학교",
+   "demand_org": "수성대학교",
+   "posted_at": "2026-12-21T19:17:11+09:00",
+   "close_at": "2027-01-06T11:00:00+09:00",
+   "budget": 0,
+   "method": "제한경쟁",
+   "contact": "서보경",
+   "tel": "053-749-7053",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01918226&bidPbancOrd=000",
+   "score": 7,
+   "hits": [
+    "숏폼",
+    "다큐멘터리",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01917287-000",
+   "kind": "bid",
+   "no": "R26BK01917287-000",
+   "title": "KFA 홍보 콘텐츠 운영 사업자 선정 입찰",
+   "org": "사단법인 대한축구협회",
+   "demand_org": "사단법인 대한축구협회",
+   "posted_at": "2026-12-21T14:58:28+09:00",
+   "close_at": "2027-01-07T15:00:00+09:00",
+   "budget": 316000000,
+   "method": "일반경쟁",
+   "contact": "문재홍",
+   "tel": "02-2002-0616",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917287&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "콘텐츠",
+    "홍보"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01917110-000",
+   "kind": "bid",
+   "no": "R26BK01917110-000",
+   "title": "중예산 한국영화 제작지원사업 장편영화 혈육(BOUND) 사운드 편집 및 믹싱 용역",
+   "org": "주식회사 비바필름",
+   "demand_org": "주식회사 비바필름",
+   "posted_at": "2026-12-21T17:49:39+09:00",
+   "close_at": "2027-01-07T18:00:00+09:00",
+   "budget": 38500000,
+   "method": "일반경쟁",
+   "contact": "이종호",
+   "tel": "***********",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917110&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "제작",
+    "편집"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "bid-R26BK01914918-000",
@@ -11505,6 +12024,28 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01917309-000",
+   "kind": "bid",
+   "no": "R26BK01917309-000",
+   "title": "2027년 뉴미디어 홍보 용역",
+   "org": "국가인권위원회",
+   "demand_org": "국가인권위원회",
+   "posted_at": "2026-12-21T15:23:33+09:00",
+   "close_at": "2027-01-11T10:00:00+09:00",
+   "budget": 64000000,
+   "method": "제한경쟁",
+   "contact": "김나연",
+   "tel": "02-2125-9723",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917309&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "홍보",
+    "미디어"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "bid-R26BK01925353-000",
@@ -11637,6 +12178,29 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01917751-000",
+   "kind": "bid",
+   "no": "R26BK01917751-000",
+   "title": "2027 화성FC 뉴미디어 콘텐츠 제작 용역",
+   "org": "재단법인 화성에프씨",
+   "demand_org": "재단법인 화성에프씨",
+   "posted_at": "2026-12-21T16:48:17+09:00",
+   "close_at": "2027-01-11T18:00:00+09:00",
+   "budget": 114999999,
+   "method": "제한경쟁",
+   "contact": "이해솔",
+   "tel": "",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01917751&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "콘텐츠",
+    "제작",
+    "미디어"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "bid-R26BK01925524-000",
@@ -11882,6 +12446,27 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01929804-000",
+   "kind": "bid",
+   "no": "R26BK01929804-000",
+   "title": "2027년 이러닝시스템 운영 용역",
+   "org": "국민연금공단",
+   "demand_org": "국민연금공단",
+   "posted_at": "2026-12-30T10:58:06+09:00",
+   "close_at": "2027-02-10T10:00:00+09:00",
+   "budget": 459100000,
+   "method": "일반경쟁",
+   "contact": "장익선",
+   "tel": "063-713-5347",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01929804&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "이러닝"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
    "id": "bid-R26BK01925573-000",
