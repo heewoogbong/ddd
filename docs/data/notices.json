@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T13:20:55.823864+09:00",
- "total": 569,
+ "updated_at": "2027-01-01T23:25:10.380239+09:00",
+ "total": 577,
  "notices": [
   {
    "id": "bid-R26BK01573703-001",
@@ -9664,6 +9664,28 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "bid-R26BK01905599-000",
+   "kind": "bid",
+   "no": "R26BK01905599-000",
+   "title": "2027년 충청북도의회소식 제작[기획·취재·편집·조판] 용역",
+   "org": "충청북도 의회사무처",
+   "demand_org": "충청북도 의회사무처",
+   "posted_at": "2026-12-15T15:26:03+09:00",
+   "close_at": "2026-12-21T10:00:00+09:00",
+   "budget": 54600000,
+   "method": "수의계약",
+   "contact": "최용선",
+   "tel": "043-220-5232",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905599&bidPbancOrd=000",
+   "score": 2,
+   "hits": [
+    "제작",
+    "편집"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T23:25:10.380239+09:00"
+  },
+  {
    "id": "bid-R26BK01897848-000",
    "kind": "bid",
    "no": "R26BK01897848-000",
@@ -9683,6 +9705,29 @@
    ],
    "starred": false,
    "first_seen": "2027-01-01T13:20:55.823864+09:00"
+  },
+  {
+   "id": "bid-R26BK01906024-000",
+   "kind": "bid",
+   "no": "R26BK01906024-000",
+   "title": "2027년 의정활동 홍보영상물 제작 용역",
+   "org": "충청북도 의회사무처",
+   "demand_org": "충청북도 의회사무처",
+   "posted_at": "2026-12-15T15:24:53+09:00",
+   "close_at": "2026-12-21T14:00:00+09:00",
+   "budget": 50000000,
+   "method": "수의계약",
+   "contact": "최용선",
+   "tel": "043-220-5232",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906024&bidPbancOrd=000",
+   "score": 7,
+   "hits": [
+    "홍보영상",
+    "영상물",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T23:25:10.380239+09:00"
   },
   {
    "id": "bid-R26BK01916586-000",
@@ -10601,6 +10646,48 @@
    "first_seen": "2027-01-01T13:20:55.823864+09:00"
   },
   {
+   "id": "bid-R26BK01905006-000",
+   "kind": "bid",
+   "no": "R26BK01905006-000",
+   "title": "2026년도 방송중·고 디지털 학습 콘텐츠 개발 사업 통합 감리",
+   "org": "한국교육개발원",
+   "demand_org": "한국교육개발원",
+   "posted_at": "2026-12-15T11:59:54+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 100000000,
+   "method": "제한경쟁",
+   "contact": "김동건",
+   "tel": "043-530-9817",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905006&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "학습콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T23:25:10.380239+09:00"
+  },
+  {
+   "id": "bid-R26BK01905580-000",
+   "kind": "bid",
+   "no": "R26BK01905580-000",
+   "title": "2027년 검단구 공식 유튜브 운영 용역",
+   "org": "인천광역시 검단구",
+   "demand_org": "인천광역시 검단구",
+   "posted_at": "2026-12-15T14:12:39+09:00",
+   "close_at": "2026-12-28T10:00:00+09:00",
+   "budget": 100000000,
+   "method": "제한경쟁",
+   "contact": "박세영",
+   "tel": "032-726-6266",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01905580&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "유튜브"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T23:25:10.380239+09:00"
+  },
+  {
    "id": "bid-R26BK01916276-000",
    "kind": "bid",
    "no": "R26BK01916276-000",
@@ -10752,6 +10839,28 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01904250-000",
+   "kind": "bid",
+   "no": "R26BK01904250-000",
+   "title": "초광역 연계 온라인 산업체 재직자 교육 콘텐츠 제작 용역",
+   "org": "동서대학교산학협력단",
+   "demand_org": "동서대학교산학협력단",
+   "posted_at": "2026-12-15T10:24:08+09:00",
+   "close_at": "2026-12-28T14:00:00+09:00",
+   "budget": 72400000,
+   "method": "제한경쟁",
+   "contact": "김병진",
+   "tel": "051-320-2058",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904250&bidPbancOrd=000",
+   "score": 4,
+   "hits": [
+    "교육콘텐츠",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T23:25:10.380239+09:00"
   },
   {
    "id": "bid-R26BK01916972-000",
@@ -10993,6 +11102,27 @@
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
   },
   {
+   "id": "bid-R26BK01904743-000",
+   "kind": "bid",
+   "no": "R26BK01904743-000",
+   "title": "2027년도 국립중앙박물관 실감콘텐츠 통합유지관리 용역",
+   "org": "조달청 서울지방조달청",
+   "demand_org": "문화체육관광부 국립중앙박물관",
+   "posted_at": "2026-12-15T14:29:29+09:00",
+   "close_at": "2026-12-29T10:00:00+09:00",
+   "budget": 836618000,
+   "method": "제한경쟁",
+   "contact": "손아롬",
+   "tel": "02-590-8877",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904743&bidPbancOrd=000",
+   "score": 3,
+   "hits": [
+    "실감콘텐츠"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T23:25:10.380239+09:00"
+  },
+  {
    "id": "bid-R26BK01911040-000",
    "kind": "bid",
    "no": "R26BK01911040-000",
@@ -11123,6 +11253,28 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01904258-000",
+   "kind": "bid",
+   "no": "R26BK01904258-000",
+   "title": "생물다양성 교육 콘텐츠 개발.제작",
+   "org": "기후에너지환경부 국립생물자원관",
+   "demand_org": "기후에너지환경부 국립생물자원관",
+   "posted_at": "2026-12-15T09:28:44+09:00",
+   "close_at": "2026-12-29T14:00:00+09:00",
+   "budget": 108000000,
+   "method": "제한경쟁",
+   "contact": "곽은정",
+   "tel": "032-590-7033",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904258&bidPbancOrd=000",
+   "score": 4,
+   "hits": [
+    "교육콘텐츠",
+    "제작"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T23:25:10.380239+09:00"
   },
   {
    "id": "bid-R26BK01910859-000",
@@ -12401,6 +12553,29 @@
    ],
    "starred": false,
    "first_seen": "2026-12-31T18:05:40.726100+09:00"
+  },
+  {
+   "id": "bid-R26BK01904187-000",
+   "kind": "bid",
+   "no": "R26BK01904187-000",
+   "title": "2027년 한국은행 동영상 제작 및 유튜브 채널 운영 용역",
+   "org": "한국은행",
+   "demand_org": "한국은행",
+   "posted_at": "2026-12-15T11:10:10+09:00",
+   "close_at": "2027-01-25T11:00:00+09:00",
+   "budget": 281432294,
+   "method": "제한경쟁",
+   "contact": "김현지",
+   "tel": "02-759-5456",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904187&bidPbancOrd=000",
+   "score": 9,
+   "hits": [
+    "영상제작",
+    "동영상제작",
+    "유튜브"
+   ],
+   "starred": false,
+   "first_seen": "2027-01-01T23:25:10.380239+09:00"
   },
   {
    "id": "bid-R26BK01927490-000",
